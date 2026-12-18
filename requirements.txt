@@ -16,6 +16,6 @@ chromadb
 #note: jupyter and ipykernel are required for running the notebook
 jupyter
 ipykernel
-
+ 
 #webapp
 streamlit
